@@ -1,7 +1,3 @@
-import os, pypandoc
-
-readme = r"""# Power BI Project
-
 > **Project status:** Portfolio documentation draft. Update the placeholders below with verified details from your actual report before publishing.
 
 ## Overview

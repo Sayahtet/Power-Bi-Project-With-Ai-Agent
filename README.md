@@ -6,10 +6,6 @@ This repository contains a Power BI project developed as a business intelligence
 
 The goal of the project is to organize data into an interactive report that helps users explore key information, monitor relevant metrics, and support data-informed decisions.
 
-**Project title:** [Add your project title]  
-**Business domain:** [Add the industry or business area]  
-**Main objective:** [Describe the main objective in one or two sentences]  
-**Power BI report:** [Add a public report link, if access is enabled]
 
 ## Project Preview
 
